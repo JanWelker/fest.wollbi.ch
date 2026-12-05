@@ -4,7 +4,7 @@
 #
 # The builder is Debian trixie, not Alpine, because the runtime is: sharp
 # ships prebuilt binaries per libc, and a musl build would not load on glibc.
-FROM node:26-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS base
+FROM node:26-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS base
 
 FROM base AS deps
 WORKDIR /app
