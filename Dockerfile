@@ -29,7 +29,7 @@ RUN mkdir -p /app/.next/standalone/media
 # nonroot is uid 65532; the deployment runs as the same one, so the volume
 # needs no chown. The Node major in the image name must match the base stage
 # and .nvmrc; Renovate moves the digest, not the name.
-FROM gcr.io/distroless/nodejs26-debian13:nonroot@sha256:856db4bb580bcae43603aeba041fb63ed778add6d65a48a09dcdf6005a271b2c AS runner
+FROM gcr.io/distroless/nodejs26-debian13:nonroot@sha256:74cf04c584a2d4a68f1dfe329f2cde4d98e5bdc37e760b4c7fe5bcb8874c9e67 AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
